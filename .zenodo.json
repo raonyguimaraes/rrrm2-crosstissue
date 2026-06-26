@@ -1,0 +1,39 @@
+{
+  "creators": [
+    {
+      "name": "Guimaraes, Raony",
+      "affiliation": "M42 Health"
+    },
+    {
+      "name": "Costa, Eduardo",
+      "affiliation": "University of Brasilia"
+    }
+  ],
+  "title": "Cross-Tissue Single-Cell Analysis of Spaceflight and Aging Reveals Bone Marrow Interferon Decline in the RRRM-2 Mission",
+  "description": "Analysis code for cross-tissue single-cell RNA sequencing study of 32 mice from the NASA RRRM-2 mission. Pseudobulk module analysis, DESeq2, GSEA, scVI integration, and RNA velocity across spleen, bone marrow, and PBMCs.",
+  "keywords": [
+    "spaceflight",
+    "single-cell RNA-seq",
+    "aging",
+    "interferon",
+    "bone marrow",
+    "RRRM-2",
+    "NASA",
+    "scVI",
+    "scRNA-seq"
+  ],
+  "license": "MIT",
+  "upload_type": "software",
+  "access_right": "open",
+  "communities": [
+    {"identifier": "nasa-gene-lab"},
+    {"identifier": "space-biology"}
+  ],
+  "related_identifiers": [
+    {
+      "relation": "is_supplement_to",
+      "identifier": "10.26030/r127-mc55",
+      "resource_type": "dataset"
+    }
+  ]
+}
