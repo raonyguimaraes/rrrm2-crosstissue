@@ -1,0 +1,22 @@
+# Data files (too large for GitHub)
+*.h5ad
+*.loom
+*.zip
+*.gz
+*.bam
+data/*
+
+# Large intermediate files
+results/*.csv
+results/figures/*
+
+# Python cache
+__pycache__/
+*.pyc
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# Docker
+docker/*.tar
